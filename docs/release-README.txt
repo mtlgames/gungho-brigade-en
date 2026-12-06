@@ -38,6 +38,8 @@ WHAT IS TRANSLATED
   Voiced lines in story scenes ........................................... Japanese audio, English subtitles
 
 CHANGES
+  v1.2  Subtitles for 15 more voiced scenes (narration and dialogue in story cutscenes, e.g. the tale 6
+        opening); two dates corrected (Mars Year 168).
   v1.1  English subtitles for the video cutscenes and for the voiced lines in story scenes.
   v1.0  First release.
 
