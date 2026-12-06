@@ -3,7 +3,7 @@ s29_0004	59	作戦目的：トレーラー脱出まで、敵の足止めを/    
 s29_0040	91	敗北条件：プレーヤーユニットの撃破/          敵のマコーリフ通過/          脱出車両の撃破	Defeat: Player unit destroyed, enemy gets/         past McAuliffe, or escape/         vehicle destroyed	
 s29_009c	79	勝利条件：プレーヤーユニットの指定領域から/          の脱出、もしくは敵の全滅	Victory: Player unit escapes from the/         marked area, or enemy wiped out	
 s29_00ec	35	敗北条件：プレーヤーユニットの撃破	Defeat: Player unit destroyed	
-s29_0110	99	  火星暦１６６年６月第１木曜日。３日前に/サンダースロックを放棄して以来、敵の攻撃は/ありません。	  First Thursday of June, Mars Year 166./Since we abandoned Thunder's Rock three/days ago, there had been no enemy attacks.	
+s29_0110	99	  火星暦１６６年６月第１木曜日。３日前に/サンダースロックを放棄して以来、敵の攻撃は/ありません。	  First Thursday of June, Mars Year 168./Since we abandoned Thunder's Rock three/days ago, there had been no enemy attacks.	
 s29_0174	63	しかし、この状態が長く続かないことは誰もが/知っていました。/	But everyone knew this would not last/long./	
 s29_01b4	31	火星の虹/「…ザザッ…ザッ…」	Rainbow of Mars/"...*Kssh-kssh*... *Kssh*..."	
 s29_01d4	31	シャベス/「次は飽和攻撃だな」	Chavez/"Next comes a saturation attack."	

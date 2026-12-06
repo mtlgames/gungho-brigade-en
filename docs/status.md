@@ -13,7 +13,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ch01-15 are story narration/dialogue (72 lines, e.g. stage 7 intro, debriefings). Transcribed (Whisper + VAD),
   translated, voice.py no longer skips XA000. Verified: stage 7 intro shows subs (work/qa/issue1/v07_sheet.png).
   Not emulator-specific (reporter blamed Beetle/Swanstation). warp.py states default to the JP disc.
-  Open: scene text s17/s29 says Mars Year 166 where the timeline (war starts March 168) needs 168; voice kept 168.
+  Year slips (JP says 166 inside the 168 chronology: s17_00f0, s29_0110, voice clips 21/24) corrected to 168, D21.
   Next: v1.2 release (owner's call).
 - **Post-1.0 (2026-11-22): voice (XA) subtitles working** (D19, docs/re/voice.md, tools/voice.py,
   tools/asm/voicesubs.asm; insert.py runs it). 276 lines translated (script/voice/subs.tsv; unsure.md = listen list).
