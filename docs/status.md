@@ -9,6 +9,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   work/states/s34 is from 8fa155c7; the rest older (regen `warp.py --all --cue build/gungho_en.cue` if needed).
 - **v1.1 (2026-11-23): FMV + voice subtitles released** (release/Gungho_Brigade_EN_v1.1.zip, patched SHA-1 4c9bcb46;
   tour 36/36 + 10 changed sheets re-verdicted ok; menus gate waived, D20; GitHub release v1.1).
+- **Issue #1 fixed (2026-12-06, not released):** XA000 was taken for 16 BGM tracks and skipped; only ch00 is BGM,
+  ch01-15 are story narration/dialogue (72 lines, e.g. stage 7 intro, debriefings). Transcribed (Whisper + VAD),
+  translated, voice.py no longer skips XA000. Verified: stage 7 intro shows subs (work/qa/issue1/v07_sheet.png).
+  Not emulator-specific (reporter blamed Beetle/Swanstation). warp.py states default to the JP disc.
+  Open: scene text s17/s29 says Mars Year 166 where the timeline (war starts March 168) needs 168; voice kept 168.
+  Next: v1.2 release (owner's call).
 - **Post-1.0 (2026-11-22): voice (XA) subtitles working** (D19, docs/re/voice.md, tools/voice.py,
   tools/asm/voicesubs.asm; insert.py runs it). 276 lines translated (script/voice/subs.tsv; unsure.md = listen list).
   Verified in PCSX-Redux on build/vtest.bin: s03, s05, s08 intros (work/qa/voice/*_sheet.png); unicorn tests

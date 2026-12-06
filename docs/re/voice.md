@@ -6,7 +6,8 @@ GUNHO.EXE addresses (load 0x80020000, file offset = addr - 0x8001f800). **verifi
 ## Clips
 - 14 XA files x 16 channels. Clip table 0x80083e9c: 200 x {s16 file, s16 channel, u32 length}; file indexes the 17
   name pointers at 0x80021324 (`\XA\XA0nn.XA;1`, 007-009 alias 006). Length unit: 21900 per second (= 365 per NTSC
-  vsync; every channel's wav duration matches). XA000 = 16 BGM clips; 184 voice clips. **verified**
+  vsync; every channel's wav duration matches). XA000: ch00 = BGM, ch01-15 = story narration and scene dialogue (17-32 s; once taken for BGM
+  and left unsubtitled, issue #1); 199 voice clips. **verified**
 - `XA_Play(clip)` 0x80051e2c, only caller the sound dispatcher 0x80052a58 (`id | 0x4000`). Sets gp+0x6c8
   (0x800a1818) = 0 at entry and -1 once CdlReadS is issued; start/end LBA at gp+0xabc / gp+0xac0. The poll
   0x80051c64 (every 8 vsyncs) pauses the CD and clears gp+0x6c8 at the end LBA. **verified** (voicewatch.lua)

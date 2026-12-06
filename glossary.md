@@ -136,6 +136,10 @@ tagged `speaker` give the speaker line of dialogue boxes.
 | プレーヤーユニット | player unit | | objectives | |
 | クロームデビル | Chrome Devil / Chrome Dvl | | Chrome Dvl only as the unit name in the battle hover box (10 chars, D12) | |
 | ジャンキー | Junkie | | | |
+| 亡霊兵団 | ghost legion | | lowercase, as s07_0998; voice XA000_06 | |
+| 失われた軍団 | lost army | | voice XA000_06 | |
+| 第二次火星動乱 | Second Martian Conflict | | voice XA000_13 | |
+| ルナ方面 | Luna | | s08_1038 Luna Front; voice XA000_11 Luna caravan | Lunae |
 | ドラグーン | Dragoon | | | |
 | マスタング | Mustang | | | |
 | マスタングＤ | Mustang D | | | |

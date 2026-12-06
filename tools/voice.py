@@ -115,7 +115,8 @@ def cmd_map(_):
 
 
 def cmd_collect(_):
-    """work/xa/*.ja.tsv -> SUBS for every voice clip in the table (XA000 = BGM skipped); never overwrites it."""
+    """work/xa/*.ja.tsv -> SUBS for every voice clip in the table (XA000 skipped: mostly BGM; its
+    narration rows were added by hand, issue #1); never overwrites it."""
     import fmv
     assert not SUBS.exists(), f'{SUBS} exists; edit it by hand'
     SUBS.parent.mkdir(exist_ok=True)
@@ -157,7 +158,7 @@ def script_order(tree=None):
                     and w & 0x3fff not in seen:
                 seen.add(w & 0x3fff)
                 out.append((w & 0x3fff, stage))
-    out += [(c, None) for c, name, _, _ in clips() if name not in (None, 'XA000') and c not in seen]
+    out += [(c, None) for c, name, _, _ in clips() if name and c not in seen]
     return out
 
 
@@ -298,7 +299,7 @@ def stage_clips(tree=None):
             if 0x4000 <= h < 0x4000 + NCLIPS:
                 per[stage].add(h & 0x3fff)
     named = set().union(*per.values())
-    common = {c for c, name, _, _ in clips(tree and tree / 'GUNHO.EXE') if name not in (None, 'XA000') and c not in named}
+    common = {c for c, name, _, _ in clips(tree and tree / 'GUNHO.EXE') if name and c not in named}
     return per, common
 
 
@@ -348,7 +349,7 @@ def blob(test=False, exe=None, only=None):
         body += struct.pack('<HHH', 0xffff, 0xffff, 0)
     for c, name, ch, ln in table:
         key = f'{name}_{ch:02d}'
-        struct.pack_into('<H', head, 0xc + 2 * c, offs.get(key, 0) if name not in (None, 'XA000') else 0)
+        struct.pack_into('<H', head, 0xc + 2 * c, offs.get(key, 0))
     out = bytes(head + body + texts)
     assert len(out) < 0x10000
     return out

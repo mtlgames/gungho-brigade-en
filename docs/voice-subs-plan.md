@@ -15,7 +15,7 @@ release) still open: docs/status.md.
 
 ## What is known (static RE, GUNHO.EXE, load 0x80020000, file off = addr - 0x8001f800)
 - XA files: 14 on disc, each 16 interleaved channels (37.8 kHz mono, 4-bit), one clip per channel = 224 channels.
-  XA000 = 16 BGM tracks (up to 187 s). XA001-016 = voice/radio clips, 3-14 s each.
+  XA000 = 1 BGM track (ch00, 187 s) + 15 longer story narration/dialogue clips (17-32 s; issue #1). XA001-016 = voice/radio clips, 3-14 s each.
 - `0x80021324`: 17 pointers to `\XA\XA0nn.XA;1` names (007-009 alias 006). Init at `0x80051d70` resolves them with
   CdSearchFile into the LBA table `0x8014d810[17]`.
 - **`XA_Play(clip)` at `0x80051e2c`**: clip 0..199 indexes `0x80083e9c`, 8 bytes each `{s16 file, s16 channel,

@@ -45,7 +45,7 @@ def test_blob_roundtrip():
         by.setdefault(fc, []).append((s, e, en))
     seen = 0
     for c, name, ch, ln in voice.clips():
-        want = sorted(by.get(f"{name}_{ch:02d}", [])) if name != "XA000" else []
+        want = sorted(by.get(f"{name}_{ch:02d}", []))
         got = cues(b, c)
         assert len(got) == len(want), c
         for (s, e, en), (v0, v1, lines) in zip(want, got):
