@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - FMV subs: `python -X utf8 tools/fmv.py extract|transcribe|collect|retime|merge|burn|insert` (lines: `script/fmv/subs.tsv`; output cached in work/fmv/out/, insert.py copies it in; rerun `burn` + `insert` after editing a line)
 - Voice subs: `python -X utf8 tools/voice.py clips|log|map|collect|batch|check|merge|build` (lines: `script/voice/subs.tsv`; insert.py appends the cue blobs + assembles `tools/asm/voicesubs.asm` with armips; probe `tools/lua/voicewatch.lua`; notes `docs/re/voice.md`)
 - Release:  `python -X utf8 tools/release.py` (xdelta vs the .bin + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Gungho Brigade (Japan).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (nightly 32338.20261121.15, `fetch_emu.py pcsx`; gitignored), BIOS `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Savestates: `work/states/`.
